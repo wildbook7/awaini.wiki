@@ -34,7 +34,10 @@ Welcome to the awaini wiki!
 
 ***
 ### 開発メモ
-* モジュールのバージョン指定で `@latest` を気軽に使うと、モジュール間の相性などでうまく動かないことがある。
+* モジュールのバージョン指定で `@latest` を気軽に使うと、モジュール間の相性などでうまく動かないことがあります。
+* 書籍[『これからはじめるReact実践入門』](https://amzn.asia/d/8cJRsqJ)の Chapter 11 を元にして、JavaScript のコードを TypeScript に変えています。
+* 書籍には記載されていませんが、Google Books API をクエリー形式で使用するには、環境変数 `GOOGLE_BOOKS_API_KEY` が必要になります。
+* 技術スタックとして「Storybook」「Redux」「Jest」の順に追加しています。
 
 ***
 ### 参考 URL
